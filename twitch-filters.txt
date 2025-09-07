@@ -1,0 +1,4 @@
+! Twitch ad block filters
+twitch.tv##+js(twitch-videoad)
+twitch.tv##.video-player__ad-overlay
+twitch.tv##.ad-banner
